@@ -30,6 +30,7 @@ Every content page on the site has a clean markdown sibling at the same URL with
 - https://fixyourrevenueengine.com/insights/business-runs-without-you.md
 - https://fixyourrevenueengine.com/insights/count-the-deal-breakers.md
 - https://fixyourrevenueengine.com/insights/growth-that-compounds.md
+- https://fixyourrevenueengine.com/insights/january-wont-save-your-pipeline.md
 - https://fixyourrevenueengine.com/insights/2027-plan-2026-engine-new-suit.md
 - https://fixyourrevenueengine.com/insights/month-nine-judges-the-hire.md
 - https://fixyourrevenueengine.com/insights/the-cost-of-doing-nothing.md
@@ -53,6 +54,7 @@ Every content page on the site has a clean markdown sibling at the same URL with
 
 ### Field reports: longer-form deep dives
 
+- [January won't save your pipeline](https://fixyourrevenueengine.com/insights/january-wont-save-your-pipeline/) (December 1, 2026): A slow December was caused one sales cycle ago, not in December. January can only close what the fall already opened, so December is a fair month to judge closing and a late one to judge opening. Read three things this week: how many deals opened in each of the last few months, whose name is on them, and how many still have a next step and a date.
 - [The 2026 Founders Report: Harder Money, Better Tools, Smaller Teams](https://fixyourrevenueengine.com/insights/founder-led-report-2026/) (June 1, 2026): One year after the 2025 series. Capital got more expensive (venture debt 7-12 percent, private debt outpacing equity), AI productivity matured (87 percent of B2B sales orgs use AI, 24 percent deployed agentic), and the survival profile of founder-led B2B firms looks structurally different. The 2025 thesis held; the runway to act on it compressed from 24 months to roughly 12.
 
 ### Featured series: The 2025 Founders Report (7 parts, the foundation)
